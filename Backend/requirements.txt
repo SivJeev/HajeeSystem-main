@@ -1,0 +1,9 @@
+flask
+flask_cors
+pandas
+mysql-connector-python
+flask_sqlalchemy
+flask_bcrypt
+pymysql
+PyJWT
+scikit-learn
